@@ -1,0 +1,248 @@
+{
+  "slug": "al-sheikh",
+  "name": "Al Sheikh Hotel & Restaurant",
+  "tagline": "Authentic Shinwari Karahi, Desi Handi & Family Dining in Chak Shehzad",
+  "shortAbout": "Welcome to Al Sheikh Hotel & Restaurant, the renowned destination for traditional Shinwari mutton, desi chicken karahi, and round-the-clock Pakistani hospitality in Chak Shehzad, Islamabad.",
+  "about": "Established as a cherished culinary landmark on Park Road, Chak Shehzad, Al Sheikh Hotel & Restaurant serves hearty, authentic Pakistani cuisine prepared over live open fires. From our legendary desi ghee mutton handi and sizzling shinwari karahi to hot tandoori roghni naans and traditional slow-brewed doodh patti chai, we bring families, travelers, and food lovers together with uncompromised taste, generous portions, and true desi warmth.",
+  "logo": null,
+  "colors": {
+    "primary": "#851A1A",
+    "primaryHover": "#A02222",
+    "secondary": "#D9A036",
+    "secondaryHover": "#EAB44D",
+    "accent": "#1A1414",
+    "bgDark": "#110D0D",
+    "bgCard": "#1C1616",
+    "bgCardHover": "#241C1C",
+    "text": "#F6F1EB",
+    "textMuted": "#B4A89C",
+    "border": "#2E2424"
+  },
+  "fonts": {
+    "display": "Playfair Display",
+    "body": "Inter",
+    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap"
+  },
+  "contact": {
+    "phone": "0300 9876543",
+    "phoneRaw": "+923009876543",
+    "whatsapp": "923009876543",
+    "email": "contact@alsheikhrestaurant.pk",
+    "address": "Park Road, Chak Shehzad, Islamabad",
+    "addressAlt": "Near National Agricultural Research Centre (NARC), Chak Shehzad",
+    "googleMapsUrl": "https://maps.google.com/?q=Al+Sheikh+Hotel+Restaurant+Chak+Shehzad+Islamabad",
+    "googleMapsEmbedQuery": "Al Sheikh Hotel and Restaurant Chak Shehzad Islamabad"
+  },
+  "hours": {
+    "note": "Open 7 Days a week for Breakfast, Lunch & Dinner (7:00 AM – 2:00 AM)",
+    "schedule": {
+      "monday": { "open": "07:00", "close": "02:00", "formatted": "7:00 AM – 2:00 AM" },
+      "tuesday": { "open": "07:00", "close": "02:00", "formatted": "7:00 AM – 2:00 AM" },
+      "wednesday": { "open": "07:00", "close": "02:00", "formatted": "7:00 AM – 2:00 AM" },
+      "thursday": { "open": "07:00", "close": "02:00", "formatted": "7:00 AM – 2:00 AM" },
+      "friday": { "open": "07:00", "close": "02:00", "formatted": "7:00 AM – 2:00 AM" },
+      "saturday": { "open": "07:00", "close": "02:00", "formatted": "7:00 AM – 2:00 AM" },
+      "sunday": { "open": "07:00", "close": "02:00", "formatted": "7:00 AM – 2:00 AM" }
+    }
+  },
+  "priceRange": "Rs 800–1,800 per person",
+  "rating": {
+    "score": 4.5,
+    "reviewCount": 78,
+    "source": "Google Reviews"
+  },
+  "services": [
+    { "name": "Spacious Family Hall", "desc": "Clean, comfortable air-conditioned family seating" },
+    { "name": "Open-Air Charpai Dining", "desc": "Traditional outdoor charpai lounge seating" },
+    { "name": "Desi Nashta & Breakfast", "desc": "Fresh Halwa Puri, Nehari & Chana from 7 AM" },
+    { "name": "Ample Valet Parking", "desc": "Easy accessible roadside parking on Park Road" }
+  ],
+  "socials": {
+    "instagram": "https://instagram.com/alsheikh.chakshehzad",
+    "facebook": "https://facebook.com/alsheikhrestaurantchakshehzad",
+    "tiktok": ""
+  },
+  "badges": [
+    "100% Halal Certified",
+    "Fresh Desi Ghee",
+    "Live Charcoal Grill"
+  ],
+  "heroImage": "chicken-karahi.jpg",
+  "aboutImage": "family-dining.jpg",
+  "signatureDishes": [
+    {
+      "id": "as-sig-karahi",
+      "name": "Al Sheikh Special Desi Chicken Karahi",
+      "nameUrdu": "الشیخ خصوصی دیسی چکن کڑاہی",
+      "description": "Organic desi murgh slow-cooked in pure desi ghee with green chilies, ginger julienne, and ripe tomatoes in a heavy iron wok.",
+      "price": 2400,
+      "tag": "Must Try",
+      "image": "chicken-karahi.jpg"
+    },
+    {
+      "id": "as-sig-mutton",
+      "name": "Shinwari Mutton Dum Handi",
+      "nameUrdu": "شنواری مٹن دم ہانڈی",
+      "description": "Tender young lamb stewed in clay handi with sea salt, crushed peppercorns and tomatoes. Rich, natural tribal recipe.",
+      "price": 2800,
+      "tag": "Chef Special",
+      "image": "mutton-karahi.jpg"
+    },
+    {
+      "id": "as-sig-chargha",
+      "name": "Sizzling Lahori Spiced Chargha",
+      "nameUrdu": "لاہوری مصالحہ دار چرغہ",
+      "description": "Full chicken steamed and deep-fried with secret spices, served with masala fries and mint raita.",
+      "price": 1650,
+      "tag": "Popular",
+      "image": "chargha.jpg"
+    }
+  ],
+  "menu": [
+    {
+      "category": "Karahi & Handi Specialties",
+      "categoryUrdu": "کڑاہی اور ہانڈی",
+      "items": [
+        {
+          "id": "as-chk-karahi",
+          "name": "Broiler Chicken Karahi",
+          "nameUrdu": "چکن کڑاہی (فل / ہاف)",
+          "description": "Fresh chicken cooked with red tomatoes and whole green spices.",
+          "prices": { "half": 1050, "full": 1850 },
+          "tags": ["Popular"],
+          "image": "chicken-karahi.jpg"
+        },
+        {
+          "id": "as-mutton-karahi",
+          "name": "Shinwari Mutton Karahi",
+          "nameUrdu": "شنواری مٹن کڑاہی",
+          "description": "Young mutton cooked with butter, black pepper, and whole tomatoes.",
+          "prices": { "half": 1550, "full": 2900 },
+          "tags": ["Signature"],
+          "image": "mutton-karahi.jpg"
+        },
+        {
+          "id": "as-tawa-qeema",
+          "name": "Special Tawa Qeema Desi Ghee",
+          "nameUrdu": "توا قیمہ دیسی گھی",
+          "description": "Coarsely ground minced beef pan-fried on flat iron tawa with ginger, garlic and green chilies.",
+          "price": 950,
+          "tags": ["Classic"]
+        }
+      ]
+    },
+    {
+      "category": "Live Charcoal BBQ",
+      "categoryUrdu": "کوئلہ باربی کیو",
+      "items": [
+        {
+          "id": "as-seekh-kabab",
+          "name": "Beef Seekh Kabab (4 Pcs)",
+          "nameUrdu": "سیخ کباب",
+          "description": "Spiced beef skewers char-grilled on live charcoal.",
+          "price": 790,
+          "tags": ["Popular"],
+          "image": "seekh-kabab.jpg"
+        },
+        {
+          "id": "as-tikka",
+          "name": "Chicken Tikka (Chest / Leg)",
+          "nameUrdu": "چکن تکہ",
+          "description": "Traditional red spiced quarter chicken off the grill.",
+          "price": 450,
+          "image": "chicken-tikka.jpg"
+        },
+        {
+          "id": "as-chapli",
+          "name": "Peshawari Chapli Kabab (2 Pcs)",
+          "nameUrdu": "پشاوری چپلی کباب",
+          "description": "Crispy fried beef patties with crushed pomegranate seeds and tomato.",
+          "price": 720,
+          "image": "chapli-kabab.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Rice & Tandoor",
+      "categoryUrdu": "پلاؤ اور تندور",
+      "items": [
+        {
+          "id": "as-pulao",
+          "name": "Mutton Yakhni Pulao",
+          "nameUrdu": "مٹن یخنی پلاؤ",
+          "description": "Traditional fragrant basmati rice cooked in seasoned mutton broth.",
+          "price": 1150,
+          "image": "pulao.jpg"
+        },
+        {
+          "id": "as-roghni-naan",
+          "name": "Special Roghni Naan",
+          "nameUrdu": "روغنی نان",
+          "description": "Hot tandoori naan brushed with butter and sesame seeds.",
+          "price": 85,
+          "image": "naan.jpg"
+        },
+        {
+          "id": "as-roti",
+          "name": "Tandoori Roti / Khameeri",
+          "nameUrdu": "تندوری روٹی",
+          "description": "Fresh whole wheat flatbread from the clay tandoor.",
+          "price": 35
+        }
+      ]
+    },
+    {
+      "category": "Tea, Lassi & Desserts",
+      "categoryUrdu": "چائے اور لسی",
+      "items": [
+        {
+          "id": "as-chai",
+          "name": "Special Doodh Patti Karak Chai",
+          "nameUrdu": "خصوصی دودھ پتی چائے",
+          "description": "Full cream milk simmered with premium tea blend and green cardamom.",
+          "price": 140,
+          "image": "chai.jpg"
+        },
+        {
+          "id": "as-lassi",
+          "name": "Makhan Wali Meethi / Namkeen Lassi",
+          "nameUrdu": "مکھن والی لسی",
+          "description": "Creamy churned yogurt drink topped with a dollop of fresh butter.",
+          "price": 220
+        },
+        {
+          "id": "as-kheer",
+          "name": "Thandi Matka Kheer",
+          "nameUrdu": "ٹھنڈی مٹکا کھیر",
+          "description": "Slow-cooked rice and milk pudding with nuts.",
+          "price": 260,
+          "image": "dessert-kheer.jpg"
+        }
+      ]
+    }
+  ],
+  "deals": [
+    {
+      "id": "as-deal-family",
+      "name": "Al Sheikh Family Feast",
+      "nameUrdu": "الشیخ فیملی دسترخوان",
+      "description": "1 Full Chicken Karahi + 4 Seekh Kababs + 4 Roghni Naan + 1 Salad & Raita + 1.5L Drink",
+      "price": 3200,
+      "originalPrice": 3650,
+      "serves": "4-5 Persons",
+      "image": "deal-combo.jpg",
+      "popular": true
+    }
+  ],
+  "gallery": [
+    { "file": "chicken-karahi.jpg", "caption": "Sizzling Desi Chicken Karahi", "category": "Food" },
+    { "file": "mutton-karahi.jpg", "caption": "Traditional Shinwari Mutton", "category": "Food" },
+    { "file": "bbq-grill-live.jpg", "caption": "Live BBQ Tandoor on Park Road", "category": "Grill" },
+    { "file": "family-dining.jpg", "caption": "Family Hall at Al Sheikh", "category": "Ambiance" },
+    { "file": "seekh-kabab.jpg", "caption": "Charcoal Grilled Beef Seekh Kababs", "category": "Food" },
+    { "file": "chai.jpg", "caption": "Our Famous Doodh Patti Chai", "category": "Tea" }
+  ],
+  "sample": true,
+  "demo": true,
+  "urduSupport": true
+}

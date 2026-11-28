@@ -1,0 +1,221 @@
+{
+  "slug": "kamran-cafe",
+  "name": "Kamran Cafe",
+  "tagline": "Artisanal Coffee, Gourmet Burgers, Paratha Rolls & Evening Chais",
+  "shortAbout": "Welcome to Kamran Cafe, your vibrant neighborhood spot for specialty coffee, loaded burgers, signature paratha rolls, and memorable hangout vibes in Islamabad.",
+  "about": "At Kamran Cafe, we blend modern cafe comfort with iconic Islamabad flavors. Whether dropping in for a morning espresso, enjoying an afternoon crisp zinger with cheesy loaded fries, or savoring our signature chicken malai paratha roll with a warm cup of Karak chai, our kitchen uses fresh ingredients, house-made sauces, and artisan recipes crafted for food lovers.",
+  "logo": null,
+  "colors": {
+    "primary": "#4E311F",
+    "primaryHover": "#67412A",
+    "secondary": "#D89F65",
+    "secondaryHover": "#E4B484",
+    "accent": "#181412",
+    "bgDark": "#100D0B",
+    "bgCard": "#181411",
+    "bgCardHover": "#221C18",
+    "text": "#F8F4EE",
+    "textMuted": "#B6A99F",
+    "border": "#2C231E"
+  },
+  "fonts": {
+    "display": "Playfair Display",
+    "body": "Inter",
+    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap"
+  },
+  "contact": {
+    "phone": "0312 3456789",
+    "phoneRaw": "+923123456789",
+    "whatsapp": "923123456789",
+    "email": "hello@kamrancafe.pk",
+    "address": "F-7 Markaz, Jinnah Super, Islamabad",
+    "addressAlt": "Near Roundabout, F-7 Markaz, Islamabad",
+    "googleMapsUrl": "https://maps.google.com/?q=Kamran+Cafe+Islamabad",
+    "googleMapsEmbedQuery": "Kamran Cafe F-7 Markaz Islamabad"
+  },
+  "hours": {
+    "note": "Open daily for Coffee, Lunch & Late Night Cravings (11:00 AM – 2:00 AM)",
+    "schedule": {
+      "monday": { "open": "11:00", "close": "02:00", "formatted": "11:00 AM – 2:00 AM" },
+      "tuesday": { "open": "11:00", "close": "02:00", "formatted": "11:00 AM – 2:00 AM" },
+      "wednesday": { "open": "11:00", "close": "02:00", "formatted": "11:00 AM – 2:00 AM" },
+      "thursday": { "open": "11:00", "close": "02:00", "formatted": "11:00 AM – 2:00 AM" },
+      "friday": { "open": "11:00", "close": "02:00", "formatted": "11:00 AM – 2:00 AM" },
+      "saturday": { "open": "11:00", "close": "02:00", "formatted": "11:00 AM – 2:00 AM" },
+      "sunday": { "open": "11:00", "close": "02:00", "formatted": "11:00 AM – 2:00 AM" }
+    }
+  },
+  "priceRange": "Rs 600–1,400 per person",
+  "rating": {
+    "score": 4.7,
+    "reviewCount": 94,
+    "source": "Google Reviews"
+  },
+  "services": [
+    { "name": "Indoor Cozy Cafe Lounge", "desc": "Air-conditioned ambiance with fast WiFi & power outlets" },
+    { "name": "Late Night Dine-In & Drive-Thru", "desc": "Hot fresh food served until 2:00 AM" },
+    { "name": "Specialty Espresso Bar", "desc": "100% Arabica beans freshly ground for every cup" },
+    { "name": "Fast Takeaway & Delivery", "desc": "Eco-friendly insulated packaging keeps rolls crisp" }
+  ],
+  "socials": {
+    "instagram": "https://instagram.com/kamrancafe.isb",
+    "facebook": "https://facebook.com/kamrancafeislamabad",
+    "tiktok": "https://tiktok.com/@kamrancafe"
+  },
+  "badges": [
+    "Fresh 100% Arabica Beans",
+    "Prime Hand-Crafted Patties",
+    "Crispy Paratha Rolls"
+  ],
+  "heroImage": "cafe-hero.jpg",
+  "aboutImage": "cafe-hero.jpg",
+  "signatureDishes": [
+    {
+      "id": "kc-sig-burger",
+      "name": "The Kamran Double Smash Burger",
+      "description": "Two seared prime beef patties smashed with grilled onions, double American cheddar cheese, house smoked secret sauce in a toasted brioche bun.",
+      "price": 890,
+      "tag": "Best Seller",
+      "image": "cafe-burger.jpg"
+    },
+    {
+      "id": "kc-sig-sandwich",
+      "name": "Grilled Chicken Club Supreme",
+      "description": "Triple-decker toasted sourdough sandwich layered with grilled chicken fillets, fried egg, cheese, crunchy lettuce and garlic aioli with crispy fries.",
+      "price": 780,
+      "tag": "Cafe Classic",
+      "image": "cafe-sandwich.jpg"
+    },
+    {
+      "id": "kc-sig-roll",
+      "name": "Cheesy Chicken Malai Boti Roll",
+      "description": "Tender charcoal-smoked chicken malai boti rolled in a flaky crispy paratha with garlic mayo sauce, pickled onions and shredded mozzarella.",
+      "price": 540,
+      "tag": "Must Try",
+      "image": "chapli-kabab.jpg"
+    },
+    {
+      "id": "kc-sig-coffee",
+      "name": "Iced Spanish Caramel Latte",
+      "description": "Double espresso shot poured over chilled milk, condensed milk sweetness and artisan caramel drizzle over crystal ice.",
+      "price": 520,
+      "tag": "Signature",
+      "image": "cold-coffee.jpg"
+    }
+  ],
+  "menu": [
+    {
+      "category": "Gourmet Burgers & Sandwiches",
+      "items": [
+        {
+          "id": "kc-crispy-zinger",
+          "name": "Crunchy Dynamite Zinger Burger",
+          "description": "Crispy golden fried chicken thigh fillet tossed in spicy dynamite mayo with iceberg lettuce on butter-toasted brioche.",
+          "price": 680,
+          "tags": ["Popular", "Spicy"],
+          "image": "cafe-burger.jpg"
+        },
+        {
+          "id": "kc-double-smash",
+          "name": "The Kamran Double Smash Burger",
+          "description": "Twin prime beef smash patties, molten cheddar, caramelized onions, house burger sauce.",
+          "price": 890,
+          "tags": ["Best Seller"],
+          "image": "cafe-burger.jpg"
+        },
+        {
+          "id": "kc-club-sandwich",
+          "name": "Classic Clubhouse Sandwich",
+          "description": "Smoked chicken, fried egg, tomato, cheddar cheese and fries.",
+          "price": 780,
+          "tags": ["Classic"],
+          "image": "cafe-sandwich.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Paratha Rolls & Street Bites",
+      "items": [
+        {
+          "id": "kc-malai-roll",
+          "name": "Chicken Malai Cheese Paratha Roll",
+          "description": "Flaky golden fried paratha loaded with creamy malai boti and melted cheese.",
+          "price": 540,
+          "tags": ["Top Choice"]
+        },
+        {
+          "id": "kc-bihari-roll",
+          "name": "Smoked Beef Bihari Kabab Roll",
+          "description": "Thin tender beef bihari strips with green chutney and onion rings in paratha.",
+          "price": 580,
+          "tags": ["Spicy"]
+        },
+        {
+          "id": "kc-loaded-fries",
+          "name": "Cheesy Pizza Loaded Fries",
+          "description": "Crispy fries topped with pizza sauce, chicken fajita chunks, jalapenos and baked cheese.",
+          "price": 590,
+          "tags": ["Snack"]
+        }
+      ]
+    },
+    {
+      "category": "Specialty Brews & Cold Drinks",
+      "items": [
+        {
+          "id": "kc-spanish-latte",
+          "name": "Iced Spanish Latte",
+          "description": "Specialty espresso with rich sweetened milk over ice.",
+          "price": 520,
+          "tags": ["Specialty"],
+          "image": "cold-coffee.jpg"
+        },
+        {
+          "id": "kc-karak-chai",
+          "name": "Kamran Special Karak Matka Chai",
+          "description": "Slow-brewed rich doodh patti chai served in traditional clay matka.",
+          "price": 180,
+          "tags": ["Essential"],
+          "image": "chai.jpg"
+        },
+        {
+          "id": "kc-kashmiri-chai",
+          "name": "Gulabi Kashmiri Chai (Pink Tea)",
+          "description": "Traditional slow-brewed pink tea with crushed almonds and pistachios.",
+          "price": 240,
+          "tags": ["Winter Favorite"]
+        },
+        {
+          "id": "kc-mint-margarita",
+          "name": "Fresh Mint Lime Margarita",
+          "description": "Refreshing crushed mint, fresh lime, rock salt and chilled soda.",
+          "price": 320,
+          "image": "mint-margarita.jpg"
+        }
+      ]
+    }
+  ],
+  "deals": [
+    {
+      "id": "kc-combo-duo",
+      "name": "The Kamran Cafe Duo Hangout Combo",
+      "description": "1 Double Smash Burger + 1 Crunchy Zinger + 1 Cheesy Loaded Fries + 2 Chilled Soft Drinks",
+      "price": 2150,
+      "originalPrice": 2550,
+      "serves": "2 Persons",
+      "image": "cafe-burger.jpg",
+      "popular": true
+    }
+  ],
+  "gallery": [
+    { "file": "cafe-hero.jpg", "caption": "The Cozy Vibe at Kamran Cafe", "category": "Ambiance" },
+    { "file": "cafe-burger.jpg", "caption": "Fresh Gourmet Double Smash Burger", "category": "Food" },
+    { "file": "cafe-sandwich.jpg", "caption": "Golden Clubhouse Sandwich Platter", "category": "Food" },
+    { "file": "cold-coffee.jpg", "caption": "Artisanal Iced Spanish Latte", "category": "Coffee" },
+    { "file": "chai.jpg", "caption": "Evening Karak Chai Gatherings", "category": "Tea" },
+    { "file": "mint-margarita.jpg", "caption": "Chilled Mint Lemonade Refreshment", "category": "Drinks" }
+  ],
+  "sample": true,
+  "demo": true,
+  "urduSupport": false
+}
