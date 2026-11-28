@@ -1,0 +1,16 @@
+{
+  "name": "aqvero-restaurants",
+  "version": "1.0.0",
+  "description": "Multi-client restaurant website system for AQVERO Technologies",
+  "main": "scripts/build.js",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "dev": "node scripts/dev-server.js",
+    "new-client": "node scripts/new-client.js"
+  },
+  "dependencies": {
+    "sharp": "^0.33.5"
+  },
+  "author": "AQVERO Technologies",
+  "license": "ISC"
+}

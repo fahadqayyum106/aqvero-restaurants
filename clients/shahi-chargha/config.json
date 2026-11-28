@@ -1,0 +1,352 @@
+{
+  "slug": "shahi-chargha",
+  "name": "Shahi Peshawri Chargha",
+  "tagline": "Authentic Peshawri Flavors & Sizzling Chargha in Faisal Town, Islamabad",
+  "shortAbout": "Welcome to Shahi Peshawri Chargha, your destination for authentic Peshawri flavors in Islamabad. We proudly serve our signature Peshawri Chargha, prepared with a special blend of traditional spices.",
+  "about": "Welcome to Shahi Peshawri Chargha, your destination for authentic Peshawri flavors in Islamabad. We proudly serve our signature Peshawri Chargha, prepared with a special blend of spices and cooked to golden perfection. From slow-simmered Shinwari mutton karahi to melt-in-the-mouth Peshawari chapli kababs and fragrant Kabuli pulao, every recipe stays true to century-old Khyber culinary traditions. Our warm family hall and attentive service bring you the authentic taste of Peshawar right in the heart of Islamabad.",
+  "logo": null,
+  "colors": {
+    "primary": "#8A1C14",
+    "primaryHover": "#A3241A",
+    "secondary": "#D4AF37",
+    "secondaryHover": "#E5BE48",
+    "accent": "#1A1716",
+    "bgDark": "#100E0E",
+    "bgCard": "#1A1716",
+    "bgCardHover": "#221E1D",
+    "text": "#F5EFE6",
+    "textMuted": "#B3A89B",
+    "border": "#2E2724"
+  },
+  "fonts": {
+    "display": "Playfair Display",
+    "body": "Inter",
+    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,400&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap"
+  },
+  "contact": {
+    "phone": "0330 5500777",
+    "phoneRaw": "+923305500777",
+    "whatsapp": "923305500777",
+    "email": "info@shahipeshawrichargha.pk",
+    "address": "Park Plaza, Basement Breeze, F18, Block B Markaz, Faisal Town, Islamabad 44000",
+    "addressAlt": "Breeze Park Plaza, Block B Main Markaz, Faisal Town Phase-I, Islamabad",
+    "googleMapsUrl": "https://maps.google.com/?q=Shahi+Peshawri+Chargha+Park+Plaza+Faisal+Town+Islamabad",
+    "googleMapsEmbedQuery": "Shahi Peshawri Chargha Breeze Park Plaza Faisal Town Islamabad"
+  },
+  "hours": {
+    "note": "Open daily until late night (12:00 PM – 12:30 AM)",
+    "isPlaceholderOpenTime": true,
+    "schedule": {
+      "monday": { "open": "12:00", "close": "00:30", "formatted": "12:00 PM – 12:30 AM" },
+      "tuesday": { "open": "12:00", "close": "00:30", "formatted": "12:00 PM – 12:30 AM" },
+      "wednesday": { "open": "12:00", "close": "00:30", "formatted": "12:00 PM – 12:30 AM" },
+      "thursday": { "open": "12:00", "close": "00:30", "formatted": "12:00 PM – 12:30 AM" },
+      "friday": { "open": "12:00", "close": "00:30", "formatted": "12:00 PM – 12:30 AM" },
+      "saturday": { "open": "12:00", "close": "00:30", "formatted": "12:00 PM – 12:30 AM" },
+      "sunday": { "open": "12:00", "close": "00:30", "formatted": "12:00 PM – 12:30 AM" }
+    }
+  },
+  "priceRange": "Rs 1,000–2,000 per person",
+  "rating": {
+    "score": 4.6,
+    "reviewCount": 11,
+    "source": "Google Reviews"
+  },
+  "services": [
+    { "name": "Family Dining Hall", "icon": "users", "desc": "Comfortable private seating for families" },
+    { "name": "Live Music & Ambience", "icon": "music", "desc": "Relaxing traditional tunes in evening hours" },
+    { "name": "Vegan & Veg Options", "icon": "leaf", "desc": "Fresh daal, vegetable karahi & salads" },
+    { "name": "Happy-Hour Specials", "icon": "clock", "desc": "Great savings on lunch and tea time" },
+    { "name": "Takeaway & Delivery", "icon": "truck", "desc": "Hot & fresh packaging right to your doorstep" },
+    { "name": "Event & Party Catering", "icon": "star", "desc": "Bulk orders & party platters available" }
+  ],
+  "socials": {
+    "instagram": "https://www.instagram.com/shahipeshawrichargha_islamabad/",
+    "facebook": "https://www.facebook.com/shahipeshawrichargha",
+    "tiktok": "https://www.tiktok.com/@shahichargha_islamabad",
+    "menuLink": "https://heyzine.com/flip-book/71ac769769.html"
+  },
+  "badges": [
+    "100% Halal Certified",
+    "Fresh Desi Ghee",
+    "Charcoal Grilled"
+  ],
+  "heroImage": "hero-chargha.jpg",
+  "aboutImage": "family-dining.jpg",
+  "signatureDishes": [
+    {
+      "id": "sig-chargha",
+      "name": "Shahi Special Peshawri Chargha",
+      "nameUrdu": "شاہی خصوصی پشاوری چرغہ",
+      "description": "Our signature whole tender chicken marinated for 12 hours in authentic Peshawari herbs & spices, fried to golden crispness, served with spiced fries, mint chutney and fresh lemons.",
+      "price": 1750,
+      "tag": "Chef Special",
+      "image": "chargha.jpg"
+    },
+    {
+      "id": "sig-mutton-karahi",
+      "name": "Shinwari Mutton Karahi (Desi Ghee)",
+      "nameUrdu": "شنواری مٹن کڑاہی",
+      "description": "Tender young mutton slow-cooked with vine-ripened tomatoes, organic green chilies, julienne ginger and black pepper in pure desi ghee. No onion, pure tribal recipe.",
+      "price": 2400,
+      "tag": "Popular",
+      "image": "mutton-karahi.jpg"
+    },
+    {
+      "id": "sig-chapli",
+      "name": "Peshawari Chapli Kabab Platter",
+      "nameUrdu": "پشاوری چپلی کباب پلیٹر",
+      "description": "Minced beef blended with crushed pomegranate seeds (anardana), coriander seeds, fresh mint, and tomato roundels, shallow-fried to crispy perfection in traditional tallow.",
+      "price": 850,
+      "tag": "Authentic",
+      "image": "chapli-kabab.jpg"
+    },
+    {
+      "id": "sig-pulao",
+      "name": "Special Kabuli Mutton Pulao",
+      "nameUrdu": "شاہی کابلی مٹن پلاؤ",
+      "description": "Aromatic long-grain aged basmati rice infused with bone broth, topped with slow-braised tender mutton shank, caramelized carrots and golden raisins.",
+      "price": 1250,
+      "tag": "Traditional",
+      "image": "pulao.jpg"
+    }
+  ],
+  "menu": [
+    {
+      "category": "Peshawri Chargha & Fried",
+      "categoryUrdu": "پشاوری چرغہ",
+      "items": [
+        {
+          "id": "chargha-full",
+          "name": "Shahi Peshawri Chargha (Full)",
+          "nameUrdu": "شاہی پشاوری چرغہ (مکمل)",
+          "description": "Full whole chicken marinated in proprietary herbs, steamed and crisp-fried. Served with signature dip & masala fries.",
+          "price": 1750,
+          "tags": ["Popular", "Spicy"],
+          "image": "chargha.jpg"
+        },
+        {
+          "id": "chargha-half",
+          "name": "Shahi Peshawri Chargha (Half)",
+          "nameUrdu": "شاہی پشاوری چرغہ (آدھا)",
+          "description": "Half portion of our famous tender spiced fried chargha with fries & sauces.",
+          "price": 950,
+          "tags": ["Popular"],
+          "image": "chargha.jpg"
+        },
+        {
+          "id": "steam-chargha",
+          "name": "Diet Oil-Free Steam Chargha",
+          "nameUrdu": "سٹیم چرغہ (آئل فری)",
+          "description": "Juicy whole chicken slow-steamed in Peshawari spices without oil. High protein, lean and healthy.",
+          "price": 1850,
+          "tags": ["Healthy", "Chef Special"],
+          "image": "hero-chargha.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Karahi Specialties",
+      "categoryUrdu": "شنواری اور دیسی کڑاہی",
+      "items": [
+        {
+          "id": "chicken-karahi-item",
+          "name": "Peshawari Chicken Karahi",
+          "nameUrdu": "پشاوری چکن کڑاہی",
+          "description": "Prepared in traditional iron wok with fresh red tomatoes, crushed green chilies, ginger and fresh coriander.",
+          "prices": { "half": 1100, "full": 1950 },
+          "tags": ["Best Seller"],
+          "image": "chicken-karahi.jpg"
+        },
+        {
+          "id": "mutton-karahi-item",
+          "name": "Shinwari Mutton Karahi",
+          "nameUrdu": "شنواری مٹن کڑاہی",
+          "description": "Fresh premium mutton cooked with salt, black pepper and tomatoes in pure butter / desi ghee.",
+          "prices": { "half": 1500, "full": 2800 },
+          "tags": ["Signature", "Popular"],
+          "image": "mutton-karahi.jpg"
+        },
+        {
+          "id": "chicken-white-karahi",
+          "name": "Chicken White Karahi (Makhmali)",
+          "nameUrdu": "چکن وائٹ کڑاہی",
+          "description": "Mild, velvety curry prepared with fresh cream, yogurt, white pepper, almonds and green cardamom.",
+          "prices": { "half": 1250, "full": 2200 },
+          "tags": ["Mild"]
+        }
+      ]
+    },
+    {
+      "category": "BBQ & Kababs",
+      "categoryUrdu": "کوئلہ باربی کیو اور کباب",
+      "items": [
+        {
+          "id": "chapli-kabab-item",
+          "name": "Peshawari Chapli Kabab (2 Pcs)",
+          "nameUrdu": "پشاوری چپلی کباب",
+          "description": "Authentic spicy beef chapli kabab with crispy lace edges, anardana and tomato slices.",
+          "price": 750,
+          "tags": ["Must Try", "Spicy"],
+          "image": "chapli-kabab.jpg"
+        },
+        {
+          "id": "seekh-kabab-item",
+          "name": "Reshmi Beef Seekh Kabab (4 Pcs)",
+          "nameUrdu": "سیخ کباب",
+          "description": "Finely minced beef skewers with subtle herbs, grilled over red hot charcoal.",
+          "price": 820,
+          "tags": ["Popular"],
+          "image": "seekh-kabab.jpg"
+        },
+        {
+          "id": "chicken-tikka-item",
+          "name": "Chicken Tikka (Chest / Leg)",
+          "nameUrdu": "چکن تکہ",
+          "description": "Quarter chicken marinated in yogurt, raw papaya and Lahori-Peshawari red tikka masala.",
+          "price": 480,
+          "tags": ["Classic"],
+          "image": "chicken-tikka.jpg"
+        },
+        {
+          "id": "malai-boti",
+          "name": "Chicken Malai Boti (8 Pcs)",
+          "nameUrdu": "ملائی بوٹی",
+          "description": "Boneless chicken cubes infused in fresh cream, cream cheese, green chilies and mild herbs.",
+          "price": 950,
+          "tags": ["Melt in Mouth"]
+        }
+      ]
+    },
+    {
+      "category": "Rice & Pulao",
+      "categoryUrdu": "پلاؤ اور چاول",
+      "items": [
+        {
+          "id": "kabuli-pulao-item",
+          "name": "Special Kabuli Mutton Pulao",
+          "nameUrdu": "کابلی مٹن پلاؤ",
+          "description": "Tender meat shank served on fragrant pulao rice topped with sweet carrots and Kishmish.",
+          "price": 1250,
+          "tags": ["Special"],
+          "image": "pulao.jpg"
+        },
+        {
+          "id": "chicken-pulao",
+          "name": "Peshawari Chicken Pulao",
+          "nameUrdu": "چکن یخنی پلاؤ",
+          "description": "Traditional chicken stock infused yakhni pulao served with cucumber raita.",
+          "price": 750,
+          "tags": ["Popular"],
+          "image": "pulao.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Tandoor & Naan",
+      "categoryUrdu": "تندوری نان اور روٹی",
+      "items": [
+        {
+          "id": "roghni-naan",
+          "name": "Shahi Roghni Naan",
+          "nameUrdu": "روغنی نان",
+          "description": "Soft fluffy tandoori naan glazed with butter and sprinkled with white sesame seeds.",
+          "price": 90,
+          "tags": ["Popular"],
+          "image": "naan.jpg"
+        },
+        {
+          "id": "garlic-naan",
+          "name": "Garlic Butter Naan",
+          "nameUrdu": "گارلک نان",
+          "description": "Tandoor-baked naan with roasted garlic bits and fresh coriander butter wash.",
+          "price": 120
+        },
+        {
+          "id": "kandahari-naan",
+          "name": "Kandahari Kulcha",
+          "nameUrdu": "قندھاری کلچہ",
+          "description": "Crispy traditional Khyber style large flat tandoori bread.",
+          "price": 70
+        }
+      ]
+    },
+    {
+      "category": "Desserts & Chai",
+      "categoryUrdu": "میٹھے اور چائے",
+      "items": [
+        {
+          "id": "karak-chai",
+          "name": "Karak Doodh Patti Chai",
+          "nameUrdu": "کڑک دودھ پتی چائے",
+          "description": "Fresh milk simmered with premium tea leaves, cardamom and caramel notes.",
+          "price": 160,
+          "tags": ["Essential"],
+          "image": "chai.jpg"
+        },
+        {
+          "id": "peshawari-qahwa",
+          "name": "Peshawari Green Tea Qahwa",
+          "nameUrdu": "پشاوری قہوہ",
+          "description": "Green tea brewed with crushed green cardamom and saffron strands, served with nabat candy.",
+          "price": 120,
+          "tags": ["Digestive"],
+          "image": "qahwa.jpg"
+        },
+        {
+          "id": "zafrani-kheer",
+          "name": "Shahi Zafrani Kheer",
+          "nameUrdu": "شاہی زعفرانی کھیر",
+          "description": "Chilled slow-simmered rice pudding with saffron, pistachios, almonds and silver leaf.",
+          "price": 320,
+          "image": "dessert-kheer.jpg"
+        },
+        {
+          "id": "mint-margarita-drink",
+          "name": "Chilled Mint Margarita",
+          "nameUrdu": "منٹ مارگریٹا",
+          "description": "Zesty crushed fresh mint leaves, lemon juice, black salt and chilled soda.",
+          "price": 280,
+          "image": "mint-margarita.jpg"
+        }
+      ]
+    }
+  ],
+  "deals": [
+    {
+      "id": "deal-chargha-family",
+      "name": "Shahi Chargha Family Feast",
+      "nameUrdu": "شاہی چرغہ فیملی فیسٹ",
+      "description": "1 Full Shahi Chargha + 1/2 Chicken Karahi + 4 Roghni Naan + 1 Salad & Raita + 1.5L Drink",
+      "price": 3450,
+      "originalPrice": 3950,
+      "serves": "3-4 Persons",
+      "image": "deal-combo.jpg",
+      "popular": true
+    },
+    {
+      "id": "deal-bbq-masti",
+      "name": "Shinwari BBQ Combo",
+      "nameUrdu": "شنواری باربی کیو کمبو",
+      "description": "2 Chapli Kababs + 4 Seekh Kababs + 1 Chicken Tikka + 3 Roghni Naan + Fresh Salad & Mint Chutney",
+      "price": 2490,
+      "originalPrice": 2850,
+      "serves": "2-3 Persons",
+      "image": "deal-combo.jpg",
+      "popular": false
+    }
+  ],
+  "gallery": [
+    { "file": "hero-chargha.jpg", "caption": "Sizzling Chargha Platter Fresh from the Flame", "category": "Food" },
+    { "file": "chicken-karahi.jpg", "caption": "Traditional Iron Wok Chicken Karahi", "category": "Food" },
+    { "file": "chapli-kabab.jpg", "caption": "Crispy Peshawari Chapli Kabab", "category": "Food" },
+    { "file": "family-dining.jpg", "caption": "Comfortable & Elegant Family Dining Hall", "category": "Ambiance" },
+    { "file": "bbq-grill-live.jpg", "caption": "Live Charcoal Tandoor & Barbecue Pit", "category": "Kitchen" },
+    { "file": "pulao.jpg", "caption": "Fragrant Kabuli Pulao with Tender Mutton", "category": "Food" },
+    { "file": "naan.jpg", "caption": "Hot Roghni Naans Straight from Clay Tandoor", "category": "Food" },
+    { "file": "qahwa.jpg", "caption": "Traditional Peshawari Qahwa with Green Cardamom", "category": "Tea" }
+  ],
+  "sample": true,
+  "demo": true,
+  "urduSupport": true
+}

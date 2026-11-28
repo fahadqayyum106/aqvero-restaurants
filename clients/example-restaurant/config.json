@@ -1,0 +1,220 @@
+{
+  "slug": "example-restaurant",
+  "name": "The Emerald Grill & Shinwari",
+  "tagline": "Artisanal Charcoal Grills & Royal Clay-Oven Dining",
+  "shortAbout": "An elevated Pakistani dining experience celebrating heritage charcoal grill recipes, slow-cooked handi curries, and warm hospitality.",
+  "about": "At The Emerald Grill & Shinwari, we celebrate the vibrant culinary heritage of Pakistan with modern culinary craft. Every cut of meat is hand-selected and slow-marinated in heirloom mountain spices before meeting natural lump charcoal flames. Whether joining us with family in our private dining lounges or hosting celebrations, our commitment is unmatched taste, pure ingredients, and timeless warmth.",
+  "logo": null,
+  "colors": {
+    "primary": "#124E3F",
+    "primaryHover": "#186955",
+    "secondary": "#E5C07B",
+    "secondaryHover": "#F0D194",
+    "accent": "#0E241E",
+    "bgDark": "#0A1411",
+    "bgCard": "#10201C",
+    "bgCardHover": "#162C26",
+    "text": "#F3F7F5",
+    "textMuted": "#9EB3AC",
+    "border": "#1E3B33"
+  },
+  "fonts": {
+    "display": "Cormorant Garamond",
+    "body": "Poppins",
+    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap"
+  },
+  "contact": {
+    "phone": "0300 1234567",
+    "phoneRaw": "+923001234567",
+    "whatsapp": "923001234567",
+    "email": "contact@emeraldgrill.pk",
+    "address": "Civic Center, Phase 4, Bahria Town, Islamabad",
+    "addressAlt": "Opposite Central Park, Phase 4, Islamabad",
+    "googleMapsUrl": "https://maps.google.com/?q=Civic+Center+Phase+4+Bahria+Town+Islamabad",
+    "googleMapsEmbedQuery": "Civic Center Phase 4 Bahria Town Islamabad"
+  },
+  "hours": {
+    "note": "Open daily for Lunch, Hi-Tea & Dinner (1:00 PM – 1:00 AM)",
+    "isPlaceholderOpenTime": false,
+    "schedule": {
+      "monday": { "open": "13:00", "close": "01:00", "formatted": "1:00 PM – 1:00 AM" },
+      "tuesday": { "open": "13:00", "close": "01:00", "formatted": "1:00 PM – 1:00 AM" },
+      "wednesday": { "open": "13:00", "close": "01:00", "formatted": "1:00 PM – 1:00 AM" },
+      "thursday": { "open": "13:00", "close": "01:00", "formatted": "1:00 PM – 1:00 AM" },
+      "friday": { "open": "13:00", "close": "01:00", "formatted": "1:00 PM – 1:00 AM" },
+      "saturday": { "open": "13:00", "close": "01:00", "formatted": "1:00 PM – 1:00 AM" },
+      "sunday": { "open": "13:00", "close": "01:00", "formatted": "1:00 PM – 1:00 AM" }
+    }
+  },
+  "priceRange": "Rs 1,500–3,000 per person",
+  "rating": {
+    "score": 4.8,
+    "reviewCount": 42,
+    "source": "Google Reviews"
+  },
+  "services": [
+    { "name": "Executive & Family Lounge", "icon": "users", "desc": "Refined interior dining with acoustic comfort" },
+    { "name": "Live Open Charcoal Kitchen", "icon": "fire", "desc": "Watch skewers prepared on live pit fires" },
+    { "name": "Rooftop Starlight Terrace", "icon": "moon", "desc": "Open air breeze dining under the stars" },
+    { "name": "Fast Delivery & Takeout", "icon": "truck", "desc": "Insulated premium thermal packaging" }
+  ],
+  "socials": {
+    "instagram": "https://instagram.com/emeraldgrill.pk",
+    "facebook": "https://facebook.com/emeraldgrill.pk",
+    "tiktok": "https://tiktok.com/@emeraldgrill.pk"
+  },
+  "badges": [
+    "Prime Aged Cuts",
+    "Organic Cold-Pressed Spices",
+    "Executive Valet"
+  ],
+  "heroImage": "bbq-grill-live.jpg",
+  "aboutImage": "family-dining.jpg",
+  "signatureDishes": [
+    {
+      "id": "sig-emerald-karahi",
+      "name": "Mutton Shinwari Dum Karahi",
+      "description": "Slow-simmered tender lamb chops in cold-pressed desi butter with cracked coriander and black pepper.",
+      "price": 2700,
+      "tag": "Signature",
+      "image": "mutton-karahi.jpg"
+    },
+    {
+      "id": "sig-emerald-platter",
+      "name": "Grand Emerald Charcoal Platter",
+      "description": "A lavish assortment of beef seekh, malai boti, chicken kasturi tikka, and mutton chops.",
+      "price": 3800,
+      "tag": "Chef Selection",
+      "image": "deal-combo.jpg"
+    },
+    {
+      "id": "sig-emerald-chargha",
+      "name": "Crisp Golden Herb Chargha",
+      "description": "Crisp-skin marinated spring chicken rubbed with our signature 18-spice herb blend.",
+      "price": 1850,
+      "tag": "Best Seller",
+      "image": "chargha.jpg"
+    }
+  ],
+  "menu": [
+    {
+      "category": "Prime Charcoal Grills",
+      "items": [
+        {
+          "id": "em-seekh-kabab",
+          "name": "Signature Beef Seekh Kabab",
+          "description": "Minced beef infused with bone marrow, saffron threads and crushed coriander.",
+          "price": 890,
+          "tags": ["Popular"],
+          "image": "seekh-kabab.jpg"
+        },
+        {
+          "id": "em-chicken-tikka",
+          "name": "Smoked Chicken Tikka (Leg/Chest)",
+          "description": "Flame-seared over babool charcoal, basted with herb butter.",
+          "price": 520,
+          "tags": ["Charcoal Flame"],
+          "image": "chicken-tikka.jpg"
+        },
+        {
+          "id": "em-chapli",
+          "name": "Peshawari Royal Chapli Kabab",
+          "description": "Hand-flattened beef patties crusted with anardana and grilled tomatoes.",
+          "price": 820,
+          "tags": ["Crisp Edges"],
+          "image": "chapli-kabab.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Clay Pot Karahi & Handi",
+      "items": [
+        {
+          "id": "em-chicken-karahi",
+          "name": "Country Chicken Desi Karahi",
+          "description": "Cooked in iron wok with fresh tomatoes, green chilies and julienned ginger.",
+          "prices": { "half": 1200, "full": 2150 },
+          "tags": ["Popular"],
+          "image": "chicken-karahi.jpg"
+        },
+        {
+          "id": "em-mutton-karahi",
+          "name": "Shinwari Tender Mutton Karahi",
+          "description": "Zero onion tribal recipe with ripe plum tomatoes and green peppers in desi ghee.",
+          "prices": { "half": 1650, "full": 3100 },
+          "tags": ["Must Try"],
+          "image": "mutton-karahi.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Rice & Tandoor",
+      "items": [
+        {
+          "id": "em-pulao",
+          "name": "Emerald Kabuli Pulao",
+          "description": "Slow-braised mutton shanks nestled over caramelized carrot and raisin basmati rice.",
+          "price": 1350,
+          "tags": ["Specialty"],
+          "image": "pulao.jpg"
+        },
+        {
+          "id": "em-naan",
+          "name": "Butter Roghni Naan",
+          "description": "Fluffy tandoori flatbread with golden sesame and pure melted butter.",
+          "price": 95,
+          "image": "naan.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Beverages & Desserts",
+      "items": [
+        {
+          "id": "em-margarita",
+          "name": "Emerald Mint Margarita",
+          "description": "Refreshing crushed mint sprigs with fresh lime and Himalayan rock salt.",
+          "price": 310,
+          "image": "mint-margarita.jpg"
+        },
+        {
+          "id": "em-chai",
+          "name": "Royal Cardamom Doodh Patti",
+          "description": "Full cream milk slow-boiled with Darjeeling and Assam tea leaves.",
+          "price": 180,
+          "image": "chai.jpg"
+        },
+        {
+          "id": "em-kheer",
+          "name": "Matka Zafrani Kheer",
+          "description": "Traditional earthen pot rice pudding with saffron and pistachio slivers.",
+          "price": 350,
+          "image": "dessert-kheer.jpg"
+        }
+      ]
+    }
+  ],
+  "deals": [
+    {
+      "id": "deal-duo-feast",
+      "name": "The Royal Duo Feast",
+      "description": "1/2 Chicken Karahi + 2 Beef Seekh Kababs + 1 Chicken Tikka + 3 Roghni Naan + 2 Drinks",
+      "price": 2750,
+      "originalPrice": 3200,
+      "serves": "2 Persons",
+      "image": "deal-combo.jpg",
+      "popular": true
+    }
+  ],
+  "gallery": [
+    { "file": "bbq-grill-live.jpg", "caption": "Live Charcoal Tandoor at Twilight", "category": "Grill" },
+    { "file": "mutton-karahi.jpg", "caption": "Simmering Mutton Shinwari Karahi", "category": "Curry" },
+    { "file": "seekh-kabab.jpg", "caption": "Artisanal Skewered Beef Kababs", "category": "Grill" },
+    { "file": "family-dining.jpg", "caption": "The Emerald Dining Lounge", "category": "Ambiance" },
+    { "file": "pulao.jpg", "caption": "Fragrant Kabuli Pulao", "category": "Rice" },
+    { "file": "naan.jpg", "caption": "Piping Hot Roghni Naans", "category": "Tandoor" }
+  ],
+  "sample": false,
+  "demo": true,
+  "urduSupport": false
+}
