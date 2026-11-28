@@ -16,7 +16,9 @@
   const cartTotalAmount = document.getElementById('cartTotalAmount');
   const cartBadgeNav = document.getElementById('cartBadgeNav');
   const cartBadgeFab = document.getElementById('cartBadgeFab');
+  const cartBadgeMobile = document.getElementById('cartBadgeMobile');
   const fabCart = document.getElementById('fabCart');
+  const mBarCartBtn = document.getElementById('mBarCartBtn');
   const cartDrawerClose = document.getElementById('cartDrawerClose');
   const orderOnWhatsAppBtn = document.getElementById('orderOnWhatsAppBtn');
   const menuSearchInput = document.getElementById('menuSearchInput');
@@ -49,7 +51,7 @@
   // Sticky Scroll & Header State
   function setupScrollEffects() {
     window.addEventListener('scroll', () => {
-      if (window.scrollY > 50) {
+      if (window.scrollY > 40) {
         navbar && navbar.classList.add('scrolled');
       } else {
         navbar && navbar.classList.remove('scrolled');
@@ -109,13 +111,12 @@
     const openMin = openH * 60 + openM;
     let closeMin = closeH * 60 + closeM;
     if (closeMin < openMin) {
-      // Over midnight (e.g. closes at 00:30)
+      // Over midnight (e.g. closes at 00:30 or 02:00)
       closeMin += 24 * 60;
     }
 
     let isCurrentlyOpen = false;
     let normalizedCurrent = currentTimeInMinutes;
-    // If it's early morning (e.g. 00:15) and previous day closed past midnight
     if (currentTimeInMinutes < openMin && closeMin > 24 * 60) {
       normalizedCurrent += 24 * 60;
     }
@@ -211,14 +212,12 @@
 
   // Cart Management
   function setupCartEvents() {
-    // Open cart drawer
     const openCart = () => {
       cartDrawer && cartDrawer.classList.add('active');
       cartOverlay && cartOverlay.classList.add('active');
       document.body.style.overflow = 'hidden';
     };
 
-    // Close cart drawer
     const closeCart = () => {
       cartDrawer && cartDrawer.classList.remove('active');
       cartOverlay && cartOverlay.classList.remove('active');
@@ -226,6 +225,7 @@
     };
 
     fabCart && fabCart.addEventListener('click', openCart);
+    mBarCartBtn && mBarCartBtn.addEventListener('click', openCart);
     document.getElementById('navCartBtn') && document.getElementById('navCartBtn').addEventListener('click', openCart);
     cartDrawerClose && cartDrawerClose.addEventListener('click', closeCart);
     cartOverlay && cartOverlay.addEventListener('click', closeCart);
@@ -257,12 +257,12 @@
 
       // Button feedback
       const originalText = btn.innerHTML;
-      btn.innerHTML = '✓ Added';
+      btn.innerHTML = '✓';
       btn.style.background = '#22C55E';
       setTimeout(() => {
         btn.innerHTML = originalText;
         btn.style.background = '';
-      }, 1000);
+      }, 800);
     });
 
     // Order type buttons in cart
@@ -273,7 +273,7 @@
         orderType = btn.getAttribute('data-type');
         const addrInput = document.getElementById('cartAddressInput');
         if (addrInput) {
-          addrInput.placeholder = orderType === 'Delivery' ? 'Delivery Address' : 'Table # or Takeaway details';
+          addrInput.placeholder = orderType === 'Delivery' ? 'Delivery Address / Sector' : 'Table # or Takeaway details';
         }
       });
     });
@@ -321,6 +321,7 @@
     // Update badges
     if (cartBadgeNav) cartBadgeNav.textContent = totalItems;
     if (cartBadgeFab) cartBadgeFab.textContent = totalItems;
+    if (cartBadgeMobile) cartBadgeMobile.textContent = totalItems;
     if (cartTotalAmount) cartTotalAmount.textContent = `Rs. ${subtotal.toLocaleString()}`;
 
     // Update list
@@ -480,7 +481,6 @@
       document.body.classList.toggle('lang-ur', isUrdu);
       langToggleBtn.textContent = isUrdu ? 'English' : 'اردو';
 
-      // Swap translations on elements with data-en and data-ur
       document.querySelectorAll('[data-en]').forEach(el => {
         const en = el.getAttribute('data-en');
         const ur = el.getAttribute('data-ur');
@@ -502,7 +502,6 @@
     }
   };
 
-  // Run on DOM loaded
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', init);
   } else {
