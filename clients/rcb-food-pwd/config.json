@@ -1,0 +1,300 @@
+{
+  "slug": "rcb-food-pwd",
+  "name": "RCB Food PWD",
+  "tagline": "Burgers, Paratha Rolls, Broast & Desi Biryani on Main PWD Road",
+  "shortAbout": "Welcome to RCB Food PWD on Main PWD Road next to Baoo Jee — serving fresh zinger burgers, crispy broast, loaded paratha rolls, Chinese platters, and aromatic biryani until 1:00 AM.",
+  "about": "Located on Main PWD Road right next to Baoo Jee, RCB Food PWD is a neighborhood favorite for freshly prepared fast food, sizzling paratha rolls, crispy chicken broast, Chinese favorites, and flavorful biryani. Whether you are dropping in during peak dining hours (1:00 PM – 9:00 PM) or ordering late-night cravings up until 1:00 AM, our kitchen delivers generous portions, bold flavors, and great value for families and friends.",
+  "logo": null,
+  "colors": {
+    "primary": "#B91C1C",
+    "primaryHover": "#DC2626",
+    "secondary": "#F59E0B",
+    "secondaryHover": "#FBBF24",
+    "accent": "#181413",
+    "bgDark": "#0F0D0C",
+    "bgCard": "#181413",
+    "bgCardHover": "#231D1B",
+    "text": "#FAF6F0",
+    "textMuted": "#B4AAA0",
+    "border": "#2E2623"
+  },
+  "fonts": {
+    "display": "Playfair Display",
+    "body": "Inter",
+    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap"
+  },
+  "contact": {
+    "phone": "0302 1959609",
+    "phoneRaw": "+923021959609",
+    "whatsapp": "923021959609",
+    "email": "contact@rcbfoodpwd.pk",
+    "address": "Main PWD Rd, next to Baoo Jee, Sector A, PWD Housing Society, Islamabad",
+    "addressAlt": "Next to Baoo Jee, Main PWD Road, Islamabad",
+    "googleMapsUrl": "https://www.google.com/maps/place/rcb+food+pwd/data=!4m2!3m1!1s0x38dfed471b1a61fd:0xe7be65d3ab7ee33a",
+    "googleMapsEmbedQuery": "RCB Food PWD Main PWD Rd next to Baoo Jee Islamabad"
+  },
+  "hours": {
+    "note": "Open daily until 1:00 AM • Popular times: 1:00 PM – 9:00 PM",
+    "isPlaceholderOpenTime": true,
+    "schedule": {
+      "monday": { "open": "12:00", "close": "01:00", "formatted": "12:00 PM – 1:00 AM" },
+      "tuesday": { "open": "12:00", "close": "01:00", "formatted": "12:00 PM – 1:00 AM" },
+      "wednesday": { "open": "12:00", "close": "01:00", "formatted": "12:00 PM – 1:00 AM" },
+      "thursday": { "open": "12:00", "close": "01:00", "formatted": "12:00 PM – 1:00 AM" },
+      "friday": { "open": "12:00", "close": "01:00", "formatted": "12:00 PM – 1:00 AM" },
+      "saturday": { "open": "12:00", "close": "01:00", "formatted": "12:00 PM – 1:00 AM" },
+      "sunday": { "open": "12:00", "close": "01:00", "formatted": "12:00 PM – 1:00 AM" }
+    }
+  },
+  "priceRange": "Rs 1,000–2,000",
+  "rating": {
+    "score": 4.6,
+    "reviewCount": 36,
+    "source": "Google Reviews"
+  },
+  "services": [
+    { "name": "Dine-In & Family Seating", "desc": "Comfortable seating right on Main PWD Road" },
+    { "name": "Open Until 1:00 AM", "desc": "Popular times from 1:00 PM to 9:00 PM daily" },
+    { "name": "Fast Food & Desi Fusion", "desc": "Burgers, broast, paratha rolls, Chinese & biryani" },
+    { "name": "Takeaway & Quick Delivery", "desc": "Hot insulated packaging across PWD & nearby sectors" }
+  ],
+  "socials": {
+    "instagram": "",
+    "facebook": "",
+    "tiktok": ""
+  },
+  "badges": [
+    "100% Halal Certified",
+    "Next to Baoo Jee • PWD",
+    "Open Until 1:00 AM"
+  ],
+  "heroImage": "deal-combo.jpg",
+  "aboutImage": "family-dining.jpg",
+  "signatureDishes": [
+    {
+      "id": "rcb-sig-zinger",
+      "name": "RCB Mega Crispy Zinger Burger",
+      "nameUrdu": "آر سی بی میگا کرسپی زنگر برگر",
+      "description": "Double-crunch spicy fried chicken fillet layered with melted cheddar cheese, iceberg lettuce, and signature garlic mayo in a toasted brioche bun.",
+      "price": 650,
+      "tag": "Best Seller",
+      "image": "cafe-burger.jpg"
+    },
+    {
+      "id": "rcb-sig-biryani",
+      "name": "RCB Special Chicken Tikka Biryani",
+      "nameUrdu": "آر سی بی اسپیشل چکن تکہ بریانی",
+      "description": "Fragrant spiced basmati rice layered with smoky charcoal chicken tikka, caramelized onions, and fresh mint raita.",
+      "price": 750,
+      "tag": "Must Try",
+      "image": "pulao.jpg"
+    },
+    {
+      "id": "rcb-sig-club",
+      "name": "Grilled Chicken Club Sandwich",
+      "nameUrdu": "گرلڈ چکن کلب سینڈوچ",
+      "description": "Triple-decker toasted sandwich packed with seasoned grilled chicken, fried egg, cheese, crisp veggies, and golden fries.",
+      "price": 720,
+      "tag": "Popular",
+      "image": "cafe-sandwich.jpg"
+    },
+    {
+      "id": "rcb-sig-broast",
+      "name": "Crispy Golden Chicken Broast",
+      "nameUrdu": "کرسپی گولڈن چکن بروسٹ",
+      "description": "Juicy pressure-fried quarter chicken with a crunchy seasoned crust, served with fries, garlic dip, and dinner roll.",
+      "price": 780,
+      "tag": "Chef Special",
+      "image": "chargha.jpg"
+    }
+  ],
+  "menu": [
+    {
+      "category": "Burgers & Club Sandwiches",
+      "categoryUrdu": "برگر اور سینڈوچز",
+      "items": [
+        {
+          "id": "rcb-mega-zinger",
+          "name": "RCB Mega Crispy Zinger Burger",
+          "nameUrdu": "میگا کرسپی زنگر برگر",
+          "description": "Crunchy spiced chicken thigh fillet with cheddar slice, crisp lettuce, and house sauce.",
+          "price": 650,
+          "tags": ["Best Seller", "Spicy"],
+          "image": "cafe-burger.jpg"
+        },
+        {
+          "id": "rcb-grilled-cheese-burger",
+          "name": "Grilled Chicken Cheese Burger",
+          "nameUrdu": "گرلڈ چکن چیز برگر",
+          "description": "Flame-grilled marinated chicken breast patty topped with melted cheese and smoky mayo.",
+          "price": 620,
+          "tags": ["Popular"],
+          "image": "cafe-burger.jpg"
+        },
+        {
+          "id": "rcb-club-sandwich",
+          "name": "Chicken Club Sandwich",
+          "nameUrdu": "چکن کلب سینڈوچ",
+          "description": "Classic three-layer toasted club sandwich with chicken, egg, cheese, and crispy fries.",
+          "price": 720,
+          "tags": ["Classic"],
+          "image": "cafe-sandwich.jpg"
+        },
+        {
+          "id": "rcb-malai-sandwich",
+          "name": "Malai Boti Sandwich",
+          "nameUrdu": "ملائی بوٹی سینڈوچ",
+          "description": "Creamy charcoal chicken malai boti tucked inside toasted bread with garlic sauce.",
+          "price": 680,
+          "tags": ["Mild"]
+        }
+      ]
+    },
+    {
+      "category": "Paratha & Shawarma Rolls",
+      "categoryUrdu": "پراٹھا اور شوارما رولز",
+      "items": [
+        {
+          "id": "rcb-zinger-paratha-roll",
+          "name": "Crispy Zinger Paratha Roll",
+          "nameUrdu": "کرسپی زنگر پراٹھا رول",
+          "description": "Flaky golden paratha wrapped around crunchy zinger strips, garlic mayo, and fresh salad.",
+          "price": 480,
+          "tags": ["Popular"],
+          "image": "chapli-kabab.jpg"
+        },
+        {
+          "id": "rcb-malai-paratha-roll",
+          "name": "Chicken Malai Boti Paratha Roll",
+          "nameUrdu": "ملائی بوٹی پراٹھا رول",
+          "description": "Tender creamy malai boti chunks rolled in crispy paratha with green chutney.",
+          "price": 520,
+          "tags": ["Must Try"]
+        },
+        {
+          "id": "rcb-shawarma-pita",
+          "name": "RCB Special Chicken Shawarma",
+          "nameUrdu": "اسپیشل چکن شوارما",
+          "description": "Soft warm pita bread filled with spiced roasted chicken, pickles, tahini, and garlic sauce.",
+          "price": 380,
+          "tags": ["Quick Bite"]
+        }
+      ]
+    },
+    {
+      "category": "Broast, Biryani & Chinese",
+      "categoryUrdu": "بروسٹ، بریانی اور چائنیز",
+      "items": [
+        {
+          "id": "rcb-broast",
+          "name": "Crispy Chicken Broast (Quarter)",
+          "nameUrdu": "کرسپی چکن بروسٹ",
+          "description": "Golden crunchy broast served with masala fries, garlic mayo dip, and bun.",
+          "price": 780,
+          "tags": ["Chef Special"],
+          "image": "chargha.jpg"
+        },
+        {
+          "id": "rcb-tikka-biryani",
+          "name": "Chicken Tikka Biryani",
+          "nameUrdu": "چکن تکہ بریانی",
+          "description": "Aromatic biryani rice topped with char-grilled chicken tikka piece and raita.",
+          "prices": { "half": 550, "full": 950 },
+          "tags": ["Popular"],
+          "image": "pulao.jpg"
+        },
+        {
+          "id": "rcb-shashlik-rice",
+          "name": "Chicken Shashlik with Egg Fried Rice",
+          "nameUrdu": "چکن شاشلک اور فرائیڈ رائس",
+          "description": "Sizzling sweet-and-tangy chicken shashlik gravy served with wok-tossed egg fried rice.",
+          "price": 980,
+          "tags": ["Chinese"],
+          "image": "chicken-karahi.jpg"
+        },
+        {
+          "id": "rcb-chowmein",
+          "name": "Chicken Chowmein",
+          "nameUrdu": "چکن چاؤمین",
+          "description": "Stir-fried noodles tossed with tender chicken strips, crunchy vegetables, and soy chili glaze.",
+          "price": 850,
+          "tags": ["Chinese"]
+        }
+      ]
+    },
+    {
+      "category": "Fries, Sides & Beverages",
+      "categoryUrdu": "فرائز اور مشروبات",
+      "items": [
+        {
+          "id": "rcb-loaded-fries",
+          "name": "Cheesy Loaded Fries",
+          "nameUrdu": "چیزی لوڈڈ فرائز",
+          "description": "Crispy fries topped with spiced chicken chunks, melted cheese sauce, and jalapenos.",
+          "price": 550,
+          "tags": ["Popular"],
+          "image": "deal-combo.jpg"
+        },
+        {
+          "id": "rcb-mint-margarita",
+          "name": "Fresh Mint Margarita",
+          "nameUrdu": "منٹ مارگریٹا",
+          "description": "Chilled crushed mint, fresh lime juice, black salt, and sparkling soda.",
+          "price": 280,
+          "image": "mint-margarita.jpg"
+        },
+        {
+          "id": "rcb-cold-coffee",
+          "name": "Classic Cold Coffee",
+          "nameUrdu": "کولڈ کافی",
+          "description": "Rich blended iced coffee topped with frothy cream.",
+          "price": 420,
+          "image": "cold-coffee.jpg"
+        },
+        {
+          "id": "rcb-karak-chai",
+          "name": "Karak Doodh Patti Chai",
+          "nameUrdu": "کڑک دودھ پتی چائے",
+          "description": "Hot cardamom-infused doodh patti brewed fresh.",
+          "price": 150,
+          "image": "chai.jpg"
+        }
+      ]
+    }
+  ],
+  "deals": [
+    {
+      "id": "rcb-deal-combo-1",
+      "name": "RCB PWD Hangout Combo",
+      "nameUrdu": "آر سی بی ہینگ آؤٹ کمبو",
+      "description": "2 Mega Crispy Zinger Burgers + 1 Zinger Paratha Roll + 1 Large Cheesy Fries + 2 Soft Drinks",
+      "price": 1850,
+      "originalPrice": 2250,
+      "serves": "2-3 Persons",
+      "image": "deal-combo.jpg",
+      "popular": true
+    },
+    {
+      "id": "rcb-deal-family",
+      "name": "RCB Family Feast Platter",
+      "nameUrdu": "آر سی بی فیملی فیسٹ",
+      "description": "1 Full Chicken Tikka Biryani + 2 Crispy Broast + 2 Chicken Shawarmas + 1.5L Drink",
+      "price": 2950,
+      "originalPrice": 3450,
+      "serves": "4-5 Persons",
+      "image": "cafe-burger.jpg",
+      "popular": false
+    }
+  ],
+  "gallery": [
+    { "file": "deal-combo.jpg", "caption": "Value Combos & Feast Platters at RCB Food PWD", "category": "Deals" },
+    { "file": "cafe-burger.jpg", "caption": "RCB Mega Crispy Zinger Burger", "category": "Burgers" },
+    { "file": "cafe-sandwich.jpg", "caption": "Toasted Grilled Chicken Club Sandwich", "category": "Sandwiches" },
+    { "file": "chargha.jpg", "caption": "Golden Crispy Chicken Broast", "category": "Broast" },
+    { "file": "pulao.jpg", "caption": "Aromatic Chicken Tikka Biryani", "category": "Rice" },
+    { "file": "family-dining.jpg", "caption": "Dine-In Hospitality on Main PWD Road", "category": "Ambiance" }
+  ],
+  "sample": true,
+  "demo": true,
+  "urduSupport": true
+}

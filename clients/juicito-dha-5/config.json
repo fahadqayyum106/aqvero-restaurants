@@ -1,0 +1,291 @@
+{
+  "slug": "juicito-dha-5",
+  "name": "Juicito DHA 5",
+  "tagline": "Fresh Juices, Monster Shakes, Gola Ganda & Fast Food in DHA Phase 5",
+  "shortAbout": "Welcome to Juicito DHA 5 at 14 St 17, Sector A DHA Phase 5, Islamabad — known for fresh seasonal juices, thick monster shakes, happy-hour food, cozy fireplace seating, and all-you-can-eat hangout vibes until 12:00 AM.",
+  "about": "Located at 14 St 17, Sector A DHA Phase 5, Islamabad, Juicito DHA 5 brings together 20+ fresh fruit juices, dry-fruit monster shakes, rainbow gola ganda, street-style chaats, and crispy fast food under one welcoming roof. Featuring cozy fireplace seating, happy-hour specials, and all-you-can-eat options, we serve dine-in, pickup, and delivery daily until 12:00 AM.",
+  "logo": null,
+  "colors": {
+    "primary": "#C2410C",
+    "primaryHover": "#EA580C",
+    "secondary": "#FBBF24",
+    "secondaryHover": "#FCD34D",
+    "accent": "#181412",
+    "bgDark": "#0F0D0B",
+    "bgCard": "#191512",
+    "bgCardHover": "#241E1A",
+    "text": "#FAF6F0",
+    "textMuted": "#B8ADA2",
+    "border": "#302721"
+  },
+  "fonts": {
+    "display": "Playfair Display",
+    "body": "Inter",
+    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap"
+  },
+  "contact": {
+    "phone": "0334 6108787",
+    "phoneRaw": "+923346108787",
+    "whatsapp": "923346108787",
+    "email": "contact@juicitodha5.pk",
+    "address": "14 St 17, Sector A DHA Phase 5, Islamabad",
+    "addressAlt": "Sector A, DHA Phase 5, Islamabad",
+    "googleMapsUrl": "https://maps.google.com/maps?q=Juicito+DHA+5,+14+St+17,+Sector+A+DHA+Phase+5,+Islamabad&ftid=0x38dfef873554cff3:0xeb75614852594d64",
+    "googleMapsEmbedQuery": "Juicito DHA 5 14 St 17 Sector A DHA Phase 5 Islamabad"
+  },
+  "hours": {
+    "note": "Open daily until 12:00 AM • Happy-hour food & cozy fireplace seating",
+    "isPlaceholderOpenTime": true,
+    "schedule": {
+      "monday": { "open": "12:00", "close": "00:00", "formatted": "12:00 PM – 12:00 AM" },
+      "tuesday": { "open": "12:00", "close": "00:00", "formatted": "12:00 PM – 12:00 AM" },
+      "wednesday": { "open": "12:00", "close": "00:00", "formatted": "12:00 PM – 12:00 AM" },
+      "thursday": { "open": "12:00", "close": "00:00", "formatted": "12:00 PM – 12:00 AM" },
+      "friday": { "open": "12:00", "close": "00:00", "formatted": "12:00 PM – 12:00 AM" },
+      "saturday": { "open": "12:00", "close": "00:00", "formatted": "12:00 PM – 12:00 AM" },
+      "sunday": { "open": "12:00", "close": "00:00", "formatted": "12:00 PM – 12:00 AM" }
+    }
+  },
+  "priceRange": "Rs 1–1,000 per person",
+  "rating": {
+    "score": 4.5,
+    "reviewCount": 73,
+    "source": "Google Reviews"
+  },
+  "services": [
+    { "name": "All You Can Eat", "desc": "Generous hangout platters & all-you-can-eat specials" },
+    { "name": "Happy-Hour Food", "desc": "Daily happy-hour deals on shakes, chaats & snacks" },
+    { "name": "Cozy Fireplace", "desc": "Warm fireplace ambiance for evening & winter dining" },
+    { "name": "Pickup & Delivery", "desc": "Fast takeaway pickup & doorstep delivery till 12 AM" }
+  ],
+  "socials": {
+    "instagram": "",
+    "facebook": "",
+    "tiktok": ""
+  },
+  "badges": [
+    "All You Can Eat",
+    "Happy-Hour Food",
+    "Cozy Fireplace • Open Till 12 AM"
+  ],
+  "heroImage": "cafe-hero.jpg",
+  "aboutImage": "family-dining.jpg",
+  "signatureDishes": [
+    {
+      "id": "juc-sig-monster",
+      "name": "Juicito Dry-Fruit Monster Shake",
+      "nameUrdu": "جوسیٹو ڈرائی فروٹ مونسٹر شیک",
+      "description": "Thick creamy blend of fresh milk, dates, cashews, almonds, and ice cream topped with crushed nuts.",
+      "price": 590,
+      "tag": "Best Seller",
+      "image": "cold-coffee.jpg"
+    },
+    {
+      "id": "juc-sig-margarita",
+      "name": "Fresh Mint & Citrus Cooler",
+      "nameUrdu": "فریش منٹ اینڈ سٹرس کولر",
+      "description": "Hand-pressed seasonal lime, crushed garden mint, and chilled sparkling soda with Himalayan rock salt.",
+      "price": 320,
+      "tag": "Refreshing",
+      "image": "mint-margarita.jpg"
+    },
+    {
+      "id": "juc-sig-zinger",
+      "name": "Crispy Zinger Burger & Fries",
+      "nameUrdu": "کرسپی زنگر برگر مع فرائز",
+      "description": "Golden crunchy fried chicken fillet with cheddar cheese, iceberg lettuce, and signature garlic sauce.",
+      "price": 620,
+      "tag": "Popular",
+      "image": "cafe-burger.jpg"
+    },
+    {
+      "id": "juc-sig-sandwich",
+      "name": "Grilled BBQ Club Sandwich",
+      "nameUrdu": "گرلڈ بی بی کیو کلب سینڈوچ",
+      "description": "Three-layer toasted club sandwich stuffed with smoky grilled chicken, egg, cheese, and crispy fries.",
+      "price": 680,
+      "tag": "Happy-Hour Favorite",
+      "image": "cafe-sandwich.jpg"
+    }
+  ],
+  "menu": [
+    {
+      "category": "Fresh Juices & Coolers",
+      "categoryUrdu": "تازہ جوس اور کولرز",
+      "items": [
+        {
+          "id": "juc-mint-margarita",
+          "name": "Juicito Mint Margarita",
+          "nameUrdu": "منٹ مارگریٹا",
+          "description": "Fresh crushed mint leaves, lime juice, black salt, and chilled soda.",
+          "price": 320,
+          "tags": ["Best Seller"],
+          "image": "mint-margarita.jpg"
+        },
+        {
+          "id": "juc-seasonal-juice",
+          "name": "Fresh Seasonal Fruit Juice (Apple / Guava / Pomegranate)",
+          "nameUrdu": "تازہ پھلوں کا جوس",
+          "description": "100% pure cold-pressed seasonal fruit juice with zero artificial sweeteners.",
+          "price": 380,
+          "tags": ["100% Pure"]
+        },
+        {
+          "id": "juc-detox-green",
+          "name": "Citrus Mint Detox Smoothie",
+          "nameUrdu": "ڈیٹاکس اسموتھی",
+          "description": "Refreshing blend of fresh green apple, cucumber, mint, and ginger.",
+          "price": 420,
+          "tags": ["Healthy"]
+        }
+      ]
+    },
+    {
+      "category": "Monster Shakes & Gola Ganda",
+      "categoryUrdu": "مونسٹر شیکس اور گولا گنڈا",
+      "items": [
+        {
+          "id": "juc-kaju-badam-shake",
+          "name": "Kaju Khajoor Badam Special Shake",
+          "nameUrdu": "کاجو کھجور بادام اسپیشل شیک",
+          "description": "Rich energy-packed shake blended with dates, roasted cashews, almonds, and cream.",
+          "price": 590,
+          "tags": ["Signature"],
+          "image": "cold-coffee.jpg"
+        },
+        {
+          "id": "juc-cold-coffee",
+          "name": "Iced Caramel Cold Coffee",
+          "nameUrdu": "آئسڈ کیرامل کولڈ کافی",
+          "description": "Double espresso blended with chilled milk, vanilla ice cream, and caramel drizzle.",
+          "price": 450,
+          "tags": ["Popular"],
+          "image": "cold-coffee.jpg"
+        },
+        {
+          "id": "juc-rainbow-gola",
+          "name": "Juicito Rainbow Jumbo Gola Ganda",
+          "nameUrdu": "رینبو جمبو گولا گنڈا",
+          "description": "Shaved ice drenched in multi-flavor syrups, condensed milk, jelly, and creamy toppings.",
+          "price": 420,
+          "tags": ["Late-Night Favorite"],
+          "image": "dessert-kheer.jpg"
+        },
+        {
+          "id": "juc-kulfa-falooda",
+          "name": "Special Kulfa Falooda",
+          "nameUrdu": "اسپیشل کلفہ فالودہ",
+          "description": "Creamy traditional kulfa served with vermicelli noodles, basil seeds, and rose syrup.",
+          "price": 480,
+          "tags": ["Sweet Treat"],
+          "image": "dessert-kheer.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Burgers, Wraps & Sandwiches",
+      "categoryUrdu": "برگر، ریپس اور سینڈوچز",
+      "items": [
+        {
+          "id": "juc-zinger-burger",
+          "name": "Crispy Zinger Burger",
+          "nameUrdu": "کرسپی زنگر برگر",
+          "description": "Golden crispy chicken thigh fillet with cheddar cheese, lettuce, and garlic mayo.",
+          "price": 620,
+          "tags": ["Popular"],
+          "image": "cafe-burger.jpg"
+        },
+        {
+          "id": "juc-bbq-club",
+          "name": "Grilled BBQ Club Sandwich",
+          "nameUrdu": "گرلڈ بی بی کیو کلب سینڈوچ",
+          "description": "Triple-decker toasted bread with grilled chicken, fried egg, cheese, and fries.",
+          "price": 680,
+          "tags": ["Happy-Hour"],
+          "image": "cafe-sandwich.jpg"
+        },
+        {
+          "id": "juc-shawarma-wrap",
+          "name": "Chicken Shawarma Wrap",
+          "nameUrdu": "چکن شوارما ریپ",
+          "description": "Tender spiced chicken rolled with pickled veggies, garlic sauce, and crispy fries.",
+          "price": 420,
+          "tags": ["Quick Bite"]
+        }
+      ]
+    },
+    {
+      "category": "Chaats, Soups & Warm Sips",
+      "categoryUrdu": "چاٹ، سوپ اور چائے",
+      "items": [
+        {
+          "id": "juc-papri-chaat",
+          "name": "Lahori Dahi Bhallay & Papri Chaat",
+          "nameUrdu": "دہی بھلے اور پاپڑی چاٹ",
+          "description": "Chilled yogurt, soft lentil dumplings, chickpeas, crispy papri, and tangy tamarind chutney.",
+          "price": 350,
+          "tags": ["Chatpata"]
+        },
+        {
+          "id": "juc-gol-gappay",
+          "name": "Sweet & Sour Gol Gappay (12 Pcs)",
+          "nameUrdu": "کھٹے میٹھے گول گپے",
+          "description": "Crispy puris filled with spiced chickpeas, potatoes, and chilled mint-tamarind water.",
+          "price": 320,
+          "tags": ["Popular"]
+        },
+        {
+          "id": "juc-hot-sour-soup",
+          "name": "Winter Hot & Sour Chicken Soup",
+          "nameUrdu": "ہاٹ اینڈ سور چکن سوپ",
+          "description": "Steaming fireplace-night favorite packed with shredded chicken, veggies, and black pepper.",
+          "price": 390,
+          "tags": ["Fireplace Special"]
+        },
+        {
+          "id": "juc-karak-chai",
+          "name": "Karak Elaichi Chai",
+          "nameUrdu": "کڑک الائچی چائے",
+          "description": "Rich slow-simmered doodh patti chai infused with crushed green cardamom.",
+          "price": 160,
+          "image": "chai.jpg"
+        }
+      ]
+    }
+  ],
+  "deals": [
+    {
+      "id": "juc-deal-happy-hour",
+      "name": "Juicito Happy-Hour Hangout Deal",
+      "nameUrdu": "جوسیٹو ہیپی آور ڈیل",
+      "description": "2 Crispy Zinger Burgers + 1 Papri Chaat + 2 Fresh Mint Margaritas + Fries",
+      "price": 1650,
+      "originalPrice": 2050,
+      "serves": "2-3 Persons",
+      "image": "deal-combo.jpg",
+      "popular": true
+    },
+    {
+      "id": "juc-deal-shake-snack",
+      "name": "Chill & Shake Duo",
+      "nameUrdu": "چِل اینڈ شیک ڈوؤ",
+      "description": "1 Grilled BBQ Club Sandwich + 1 Chicken Shawarma Wrap + 2 Monster / Cold Coffee Shakes",
+      "price": 1790,
+      "originalPrice": 2140,
+      "serves": "2 Persons",
+      "image": "cold-coffee.jpg",
+      "popular": false
+    }
+  ],
+  "gallery": [
+    { "file": "cafe-hero.jpg", "caption": "Cozy Lounge & Fireplace Seating at Juicito DHA 5", "category": "Ambiance" },
+    { "file": "mint-margarita.jpg", "caption": "Fresh Mint Margarita & Citrus Coolers", "category": "Juices" },
+    { "file": "cold-coffee.jpg", "caption": "Signature Monster Shakes & Iced Coffee", "category": "Shakes" },
+    { "file": "cafe-burger.jpg", "caption": "Crispy Zinger Burger Fresh Off the Fryer", "category": "Fast Food" },
+    { "file": "cafe-sandwich.jpg", "caption": "Grilled BBQ Club Sandwich Platter", "category": "Sandwiches" },
+    { "file": "dessert-kheer.jpg", "caption": "Gola Ganda & Traditional Desserts", "category": "Desserts" }
+  ],
+  "sample": true,
+  "demo": true,
+  "urduSupport": true
+}
