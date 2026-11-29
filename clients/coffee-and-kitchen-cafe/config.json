@@ -3,7 +3,7 @@
   "name": "Coffee & Kitchen Cafe",
   "tagline": "24-Hour Family Restaurant, Specialty Coffee & Kitchen on Lehtrar Road",
   "shortAbout": "Welcome to Coffee & Kitchen Cafe at Thanda Pani, Lehtrar Rd — a 24-hour family restaurant serving freshly brewed coffee, gourmet burgers, sandwiches, and hearty family platters around the clock.",
-  "about": "Located at Thanda Pani on Lehtrar Road, Coffee & Kitchen Cafe is a welcoming 24-hour family restaurant designed for late-night coffee cravings, relaxed afternoon hangouts, and hearty family dinners. With popular dining hours from 2:00 PM to 10:00 PM and round-the-clock service, our kitchen brings together barista-crafted coffee, loaded burgers, toasted sandwiches, and traditional family platters.",
+  "about": "Located at Thanda Pani, Arsalan Town on Lehtrar Road, Coffee & Kitchen Cafe is a welcoming 24-hour family restaurant featuring family seating, rooftop/outdoor hall views, and round-the-clock hospitality. With popular dining hours from 2:00 PM to 10:00 PM and 24-hour service, our kitchen brings together barista-crafted coffee, loaded burgers, toasted sandwiches, and hearty family platters.",
   "logo": null,
   "colors": {
     "primary": "#6F4E37",
@@ -24,11 +24,11 @@
     "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap"
   },
   "contact": {
-    "phone": "0300 0000000",
-    "phoneRaw": "+923000000000",
-    "whatsapp": "923000000000",
+    "phone": "0335 9134138",
+    "phoneRaw": "+923359134138",
+    "whatsapp": "923359134138",
     "email": "contact@coffeeandkitchencafe.pk",
-    "address": "Thanda Pani, Lehtrar Rd, Islamabad",
+    "address": "Thanda Pani, Lehtrar Rd, Arsalan Town, Islamabad",
     "addressAlt": "Main Lehtrar Road, Thanda Pani, Islamabad",
     "googleMapsUrl": "https://www.google.com/maps/place/Coffee+%26+Kitchen+Cafe/data=!4m2!3m1!1s0x38dfe9480522b899:0xbde57cfb1315e7da",
     "googleMapsEmbedQuery": "Coffee & Kitchen Cafe Thanda Pani Lehtrar Rd Islamabad"
