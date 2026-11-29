@@ -104,6 +104,15 @@
     const todaySched = cfg.hours.schedule[currentDay];
     if (!todaySched) return;
 
+    if (todaySched.is24Hours || (todaySched.open === '00:00' && (todaySched.close === '00:00' || todaySched.close === '24:00'))) {
+      liveStatusElem.innerHTML = `
+        <span class="status-indicator"></span>
+        <span>Open now • Open 24 hours</span>
+      `;
+      liveStatusElem.className = 'status-pill status-open';
+      return;
+    }
+
     // Parse open/close
     const [openH, openM] = todaySched.open.split(':').map(Number);
     const [closeH, closeM] = todaySched.close.split(':').map(Number);

@@ -1,0 +1,259 @@
+{
+  "slug": "coffee-and-kitchen-cafe",
+  "name": "Coffee & Kitchen Cafe",
+  "tagline": "24-Hour Family Restaurant, Specialty Coffee & Kitchen on Lehtrar Road",
+  "shortAbout": "Welcome to Coffee & Kitchen Cafe at Thanda Pani, Lehtrar Rd — a 24-hour family restaurant serving freshly brewed coffee, gourmet burgers, sandwiches, and hearty family platters around the clock.",
+  "about": "Located at Thanda Pani on Lehtrar Road, Coffee & Kitchen Cafe is a welcoming 24-hour family restaurant designed for late-night coffee cravings, relaxed afternoon hangouts, and hearty family dinners. With popular dining hours from 2:00 PM to 10:00 PM and round-the-clock service, our kitchen brings together barista-crafted coffee, loaded burgers, toasted sandwiches, and traditional family platters.",
+  "logo": null,
+  "colors": {
+    "primary": "#6F4E37",
+    "primaryHover": "#8B6245",
+    "secondary": "#D9A05B",
+    "secondaryHover": "#E5B476",
+    "accent": "#17120F",
+    "bgDark": "#0E0B09",
+    "bgCard": "#17120F",
+    "bgCardHover": "#211A16",
+    "text": "#FAF5EE",
+    "textMuted": "#B5A799",
+    "border": "#2E241E"
+  },
+  "fonts": {
+    "display": "Playfair Display",
+    "body": "Inter",
+    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap"
+  },
+  "contact": {
+    "phone": "0300 0000000",
+    "phoneRaw": "+923000000000",
+    "whatsapp": "923000000000",
+    "email": "contact@coffeeandkitchencafe.pk",
+    "address": "Thanda Pani, Lehtrar Rd, Islamabad",
+    "addressAlt": "Main Lehtrar Road, Thanda Pani, Islamabad",
+    "googleMapsUrl": "https://www.google.com/maps/place/Coffee+%26+Kitchen+Cafe/data=!4m2!3m1!1s0x38dfe9480522b899:0xbde57cfb1315e7da",
+    "googleMapsEmbedQuery": "Coffee & Kitchen Cafe Thanda Pani Lehtrar Rd Islamabad"
+  },
+  "hours": {
+    "note": "Open 24 hours daily • Popular times: 2:00 PM – 10:00 PM",
+    "isPlaceholderOpenTime": false,
+    "schedule": {
+      "monday": { "open": "00:00", "close": "24:00", "is24Hours": true, "formatted": "Open 24 hours" },
+      "tuesday": { "open": "00:00", "close": "24:00", "is24Hours": true, "formatted": "Open 24 hours" },
+      "wednesday": { "open": "00:00", "close": "24:00", "is24Hours": true, "formatted": "Open 24 hours" },
+      "thursday": { "open": "00:00", "close": "24:00", "is24Hours": true, "formatted": "Open 24 hours" },
+      "friday": { "open": "00:00", "close": "24:00", "is24Hours": true, "formatted": "Open 24 hours" },
+      "saturday": { "open": "00:00", "close": "24:00", "is24Hours": true, "formatted": "Open 24 hours" },
+      "sunday": { "open": "00:00", "close": "24:00", "is24Hours": true, "formatted": "Open 24 hours" }
+    }
+  },
+  "priceRange": "Rs 2,000–3,000",
+  "rating": {
+    "score": 3.8,
+    "reviewCount": 76,
+    "source": "Google Reviews"
+  },
+  "services": [
+    { "name": "Open 24 Hours", "desc": "Serving coffee, meals & snacks round the clock" },
+    { "name": "Family Restaurant", "desc": "Spacious family dining hall on Lehtrar Road" },
+    { "name": "Peak Hours: 2 PM – 10 PM", "desc": "Popular afternoon & evening dining atmosphere" },
+    { "name": "Fresh Brews & Kitchen", "desc": "Specialty coffee, fast food & desi family platters" }
+  ],
+  "socials": {
+    "instagram": "",
+    "facebook": "",
+    "tiktok": ""
+  },
+  "badges": [
+    "Family Restaurant",
+    "Open 24 Hours",
+    "Thanda Pani • Lehtrar Rd"
+  ],
+  "heroImage": "cafe-hero.jpg",
+  "aboutImage": "family-dining.jpg",
+  "signatureDishes": [
+    {
+      "id": "ckc-sig-latte",
+      "name": "Iced Caramel Espresso Latte",
+      "nameUrdu": "آئسڈ کیرامل ایسپریسو لاٹے",
+      "description": "Double-shot fresh Arabica espresso poured over chilled milk, ice, and rich salted caramel drizzle.",
+      "price": 650,
+      "tag": "Cafe Signature",
+      "image": "cold-coffee.jpg"
+    },
+    {
+      "id": "ckc-sig-burger",
+      "name": "Kitchen Special Beef Smash Burger",
+      "nameUrdu": "کچن اسپیشل بیف سمیش برگر",
+      "description": "Juicy double-seared beef patties with melted cheddar, caramelized onions, house sauce, and crispy fries.",
+      "price": 1250,
+      "tag": "Best Seller",
+      "image": "cafe-burger.jpg"
+    },
+    {
+      "id": "ckc-sig-club",
+      "name": "Grand Family Club Sandwich",
+      "nameUrdu": "گرینڈ فیملی کلب سینڈوچ",
+      "description": "Triple-decker toasted sourdough club stacked with grilled chicken, fried egg, cheese, and seasoned fries.",
+      "price": 1050,
+      "tag": "Popular",
+      "image": "cafe-sandwich.jpg"
+    },
+    {
+      "id": "ckc-sig-karahi",
+      "name": "Special Desi Chicken Karahi",
+      "nameUrdu": "اسپیشل دیسی چکن کڑاہی",
+      "description": "Fresh chicken cooked to order in an iron wok with ripe tomatoes, green chilies, ginger, and pure butter.",
+      "price": 2250,
+      "tag": "Family Favorite",
+      "image": "chicken-karahi.jpg"
+    }
+  ],
+  "menu": [
+    {
+      "category": "Specialty Coffee & Coolers",
+      "categoryUrdu": "اسپیشل کافی اور مشروبات",
+      "items": [
+        {
+          "id": "ckc-iced-latte",
+          "name": "Iced Caramel Latte",
+          "nameUrdu": "آئسڈ کیرامل لاٹے",
+          "description": "Fresh espresso shots blended with chilled milk and rich caramel syrup.",
+          "price": 650,
+          "tags": ["Popular"],
+          "image": "cold-coffee.jpg"
+        },
+        {
+          "id": "ckc-karak-chai",
+          "name": "Cardamom Karak Doodh Patti",
+          "nameUrdu": "کڑک الائچی دودھ پتی",
+          "description": "Slow-brewed full cream milk tea with crushed green cardamom, served 24/7.",
+          "price": 220,
+          "tags": ["24/7 Favorite"],
+          "image": "chai.jpg"
+        },
+        {
+          "id": "ckc-mint-margarita",
+          "name": "Fresh Mint Lime Margarita",
+          "nameUrdu": "فریش منٹ مارگریٹا",
+          "description": "Chilled crushed garden mint with fresh lime juice and sparkling soda.",
+          "price": 380,
+          "image": "mint-margarita.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Burgers & Sandwiches",
+      "categoryUrdu": "برگر اور سینڈوچز",
+      "items": [
+        {
+          "id": "ckc-smash-burger",
+          "name": "Kitchen Special Beef Smash Burger",
+          "nameUrdu": "بیف سمیش برگر",
+          "description": "Twin seared beef patties with cheddar cheese, grilled onions, and signature sauce.",
+          "price": 1250,
+          "tags": ["Best Seller"],
+          "image": "cafe-burger.jpg"
+        },
+        {
+          "id": "ckc-zinger-burger",
+          "name": "Crispy Zinger Crunch Burger",
+          "nameUrdu": "کرسپی زنگر برگر",
+          "description": "Golden fried chicken thigh fillet with spicy mayo, lettuce, and fries.",
+          "price": 890,
+          "tags": ["Popular"],
+          "image": "cafe-burger.jpg"
+        },
+        {
+          "id": "ckc-club-sandwich",
+          "name": "Grand Family Club Sandwich",
+          "nameUrdu": "گرینڈ کلب سینڈوچ",
+          "description": "Three-layer toasted club with grilled chicken, egg, cheese, and fries.",
+          "price": 1050,
+          "tags": ["Classic"],
+          "image": "cafe-sandwich.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Family Kitchen & Karahi",
+      "categoryUrdu": "فیملی کچن اور کڑاہی",
+      "items": [
+        {
+          "id": "ckc-chicken-karahi",
+          "name": "Special Desi Chicken Karahi",
+          "nameUrdu": "دیسی چکن کڑاہی",
+          "description": "Traditional iron wok chicken karahi finished with ginger julienne and green chilies.",
+          "prices": { "half": 1250, "full": 2250 },
+          "tags": ["Family Favorite"],
+          "image": "chicken-karahi.jpg"
+        },
+        {
+          "id": "ckc-mutton-karahi",
+          "name": "Shinwari Mutton Karahi",
+          "nameUrdu": "شنواری مٹن کڑاہی",
+          "description": "Tender mutton simmered with fresh tomatoes, black pepper, and desi ghee.",
+          "prices": { "half": 1750, "full": 3200 },
+          "tags": ["Chef Special"],
+          "image": "mutton-karahi.jpg"
+        },
+        {
+          "id": "ckc-roghni-naan",
+          "name": "Butter Roghni Naan",
+          "nameUrdu": "بٹر روغنی نان",
+          "description": "Soft tandoori naan glazed with butter and toasted sesame seeds.",
+          "price": 110,
+          "image": "naan.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Desserts",
+      "categoryUrdu": "میٹھے",
+      "items": [
+        {
+          "id": "ckc-kheer",
+          "name": "Matka Zafrani Kheer",
+          "nameUrdu": "مٹکا زعفرانی کھیر",
+          "description": "Slow-cooked creamy rice pudding topped with saffron and crushed pistachios.",
+          "price": 380,
+          "image": "dessert-kheer.jpg"
+        }
+      ]
+    }
+  ],
+  "deals": [
+    {
+      "id": "ckc-deal-family",
+      "name": "Coffee & Kitchen Family Platter",
+      "nameUrdu": "کافی اینڈ کچن فیملی پلیٹر",
+      "description": "1 Full Chicken Karahi + 1 Grand Club Sandwich + 4 Roghni Naan + 2 Mint Margaritas + 1.5L Drink",
+      "price": 2850,
+      "originalPrice": 3400,
+      "serves": "3-4 Persons",
+      "image": "deal-combo.jpg",
+      "popular": true
+    },
+    {
+      "id": "ckc-deal-cafe-duo",
+      "name": "Midnight Coffee & Burger Duo",
+      "nameUrdu": "مڈ نائٹ کافی اینڈ برگر ڈیل",
+      "description": "2 Beef Smash Burgers + 2 Iced Caramel Lattes + Large Seasoned Fries",
+      "price": 2450,
+      "originalPrice": 2950,
+      "serves": "2 Persons",
+      "image": "cafe-burger.jpg",
+      "popular": false
+    }
+  ],
+  "gallery": [
+    { "file": "cafe-hero.jpg", "caption": "Coffee & Kitchen Cafe Interior", "category": "Ambiance" },
+    { "file": "cold-coffee.jpg", "caption": "Barista Iced Caramel Espresso Latte", "category": "Coffee" },
+    { "file": "cafe-burger.jpg", "caption": "Kitchen Special Beef Smash Burger", "category": "Burgers" },
+    { "file": "cafe-sandwich.jpg", "caption": "Toasted Grand Family Club Sandwich", "category": "Sandwiches" },
+    { "file": "chicken-karahi.jpg", "caption": "Sizzling Desi Chicken Karahi", "category": "Kitchen" },
+    { "file": "family-dining.jpg", "caption": "24-Hour Family Dining on Lehtrar Road", "category": "Ambiance" }
+  ],
+  "sample": true,
+  "demo": true,
+  "urduSupport": true
+}
